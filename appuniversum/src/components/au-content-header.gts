@@ -24,9 +24,11 @@ export default class AuContentHeader extends Component<AuContentHeaderSignature>
       class="au-c-content-header {{this.pictureSize}}"
       ...attributes
     >
-      <picture class="au-c-content-header__bg">
-        {{yield}}
-      </picture>
+      {{#if (has-block)}}
+        <picture class="au-c-content-header__bg">
+          {{yield}}
+        </picture>
+      {{/if}}
       <div class="au-c-content-header__wrapper">
         <div class="au-o-layout">
           {{#if @titlePartOne}}
