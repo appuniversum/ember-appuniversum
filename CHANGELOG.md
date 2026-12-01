@@ -1,3 +1,10 @@
+## v4.6.0 (2026-12-01)
+
+#### :rocket: Enhancement
+* [#596](https://github.com/appuniversum/ember-appuniversum/pull/596) Support `<AuContentHeader>` without images ([@Windvis](https://github.com/Windvis))
+* [#595](https://github.com/appuniversum/ember-appuniversum/pull/595) [LV-65] Add support for the ABB branding ([@Windvis](https://github.com/Windvis))
+
+
 ## v4.5.1 (2026-10-14)
 
 #### :bug: Bug Fix
