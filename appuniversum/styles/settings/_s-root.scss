@@ -87,6 +87,12 @@
   --vl-picton-100: #32b1e9;
   --vl-picton-120: #16465b;
 
+  // Brand colors
+  // Components should consume these semantic variables, never the raw palette colors.
+  // Alternative brands are activated with a `data-au-brand` attribute, e.g. on the root <html> element.
+  --au-brand-color: var(--au-yellow-300);
+  --au-brand-text: var(--au-gray-900);
+
   // UI colors
   --au-page-bg: #ffffff;
   --au-select-text-color: #333332;
@@ -146,4 +152,20 @@
   --au-z-index-alpha: 1;
   --au-z-index-beta: 2;
   --au-z-index-gamma: 3;
+}
+
+/* ==================================
+   Alternative brands
+   Apps opt in by setting data-au-brand on an element, usually the root <html> element:
+   <html data-au-brand="abb">. The brand variables inherit to all children, so the
+   attribute can be placed on any ancestor. For apps rendered inside a shadow root,
+   set the attribute on the shadow host instead.
+   ================================== */
+
+[data-au-brand="abb"],
+[data-au-brand="ABB"],
+:host([data-au-brand="abb"]),
+:host([data-au-brand="ABB"]) {
+  --au-brand-color: #006d6f;
+  --au-brand-text: var(--au-white);
 }
