@@ -1,0 +1,122 @@
+import { Meta } from "@storybook/addon-docs";
+
+<Meta title="Variables/Branding" />
+
+<style>{`
+  .sbdocs-p,
+  .sbdocs-ul,
+  .sbdocs-li,
+  .sbdocs-p code {
+    font-weight: 400;
+    font-size: 1.6rem;
+  }
+
+  .sbdocs-a {
+    display: inline-flex;
+    align-items: center;
+    font-family: var(--au-font);
+    transition: color var(--au-transition), text-decoration var(--au-transition);
+    font-weight: var(--au-regular);
+    text-decoration: underline;
+    text-decoration-color: var(--au-blue-300);
+    color: var(--au-blue-700);
+  }
+
+  .sbdocs-a:visited {
+    color: var(--au-blue-700);
+  }
+
+  .sbdocs-a:hover,
+  .sbdocs-a:focus {
+    color: var(--au-blue-900);
+    text-decoration-color: var(--au-blue-200);
+  }
+
+  .sbdocs-a:focus {
+    outline: var(--au-outline);
+    outline-offset: var(--au-outline-offset);
+  }
+
+  code {
+    font-family: courier, monospace;
+  }
+
+  .os-content {
+    background-color: var(--au-gray-100);
+  }
+
+  .au-d-swatch__name {
+    font-family: monospace;
+    font-weight: 500;
+    margin-bottom: .3rem !important;
+    margin-top: 0 !important;
+  }
+
+  .au-d-swatch__value {
+    font-family: monospace;
+    font-weight: 500;
+    margin-bottom: .3rem !important;
+    margin-top: 0 !important;
+  }
+
+  .au-d-swatch__contrast {
+    font-weight: 300;
+    margin-bottom: 0 !important;
+    margin-top: 0 !important;
+  }
+`}</style>
+
+# Branding
+
+Appuniversum ships with a default brand color (Flanders yellow), used by the content header, the brand badge, and other brand elements. Apps can opt into an alternative brand by setting a `data-au-brand` attribute on the root `<html>` element in `index.html`:
+
+```html
+<html lang="nl" data-au-brand="ABB">
+```
+
+The attribute can be placed on any element — the brand variables inherit to all its children, so theming a subtree works too.
+
+## Available brands
+
+<div class="au-o-box au-d-component au-u-margin-top">
+  <div class="au-u-margin-top-small">
+    <div class="au-o-grid au-o-grid--small u-margin-bottom">
+      <div class="au-o-grid__item au-u-1-2 au-u-1-4@small">
+        <div class="au-o-box au-o-box--flush">
+          <div class="au-d-swatch" style={{ backgroundColor: "#ffe615" }}>
+            <p class="au-d-swatch__name" style={{ color: "#333332" }}>
+              Vlaanderen (default)
+            </p>
+            <p class="au-d-swatch__value" style={{ color: "#333332" }}>
+              --au-brand-color: #ffe615
+            </p>
+            <p class="au-d-swatch__contrast" style={{ color: "#333332" }}>
+              --au-brand-text: #333332
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="au-o-grid__item au-u-1-2 au-u-1-4@small">
+        <div class="au-o-box au-o-box--flush">
+          <div class="au-d-swatch" style={{ backgroundColor: "#006d6f" }}>
+            <p class="au-d-swatch__name" style={{ color: "#ffffff" }}>
+              ABB (Agentschap Binnenlands Bestuur)
+            </p>
+            <p class="au-d-swatch__value" style={{ color: "#ffffff" }}>
+              --au-brand-color: #006d6f
+            </p>
+            <p class="au-d-swatch__contrast" style={{ color: "#ffffff" }}>
+              --au-brand-text: #ffffff
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+Only the brands listed above are supported. Custom colors are not officially supported. Open a ticket if you want to add support for other level 2-3 government organizations.
+
+## Shadow DOM
+
+If your app renders inside a shadow root, set `data-au-brand` on the shadow host element instead of `<html>`. The brand variables inherit into the shadow tree automatically.

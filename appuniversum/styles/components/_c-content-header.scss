@@ -14,8 +14,8 @@
   overflow: hidden;
   max-height: 40rem;
   min-height: 10rem;
-  color: var(--au-gray-900);
-  background-color: var(--au-yellow-300);
+  color: var(--au-brand-text);
+  background-color: var(--au-brand-color);
 }
 
 .au-c-content-header__bg {
@@ -43,7 +43,7 @@
     left: -0.1rem;
     top: 50%;
     transform: translateY(-50%);
-    border-bottom: 40rem solid var(--au-yellow-300);
+    border-bottom: 40rem solid var(--au-brand-color);
     border-right: 13.68rem solid transparent;
   }
 
