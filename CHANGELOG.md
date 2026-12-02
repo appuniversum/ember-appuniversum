@@ -1,3 +1,9 @@
+## v4.6.1 (2026-12-02)
+
+#### :bug: Bug Fix
+* [#597](https://github.com/appuniversum/ember-appuniversum/pull/597) Update the ABB brand color ([@Windvis](https://github.com/Windvis))
+
+
 ## v4.6.0 (2026-12-01)
 
 #### :rocket: Enhancement
